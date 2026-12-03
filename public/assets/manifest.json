@@ -1,0 +1,22 @@
+{
+  "photoOverrides": {
+    "example-photo.jpg": {
+      "title": "Golden Hour Smile",
+      "caption": "Replace or add real filenames from public/assets/photos/ here to set custom captions.",
+      "date": "Special Day",
+      "featured": true
+    }
+  },
+  "videoOverrides": {
+    "example-video.mp4": {
+      "title": "Our Favorite Moment",
+      "caption": "Add custom titles or captions for videos in public/assets/videos/."
+    }
+  },
+  "musicOverrides": {
+    "example-song.mp3": {
+      "title": "Our Song",
+      "artist": "For My Love"
+    }
+  }
+}

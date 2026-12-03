@@ -1,0 +1,137 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Cormorant Garamond", Georgia, serif;
+  --font-script: "Dancing Script", cursive;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+
+  --color-blush-50: #fff9f7;
+  --color-blush-100: #fff0ed;
+  --color-blush-200: #fde2df;
+  --color-rose-gold: #c98a7c;
+  --color-rose-gold-light: #e5b8ad;
+  --color-rose-gold-dark: #9e5f53;
+  --color-romantic-red: #c9184a;
+  --color-romantic-deep: #800f2f;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    background-color: #fff9f7;
+    color: #3a2027;
+  }
+
+  body {
+    overflow-x: hidden;
+    background:
+      radial-gradient(circle at 12% 10%, rgba(255, 224, 230, 0.72) 0%, transparent 45%),
+      radial-gradient(circle at 88% 18%, rgba(235, 198, 185, 0.55) 0%, transparent 42%),
+      radial-gradient(circle at 50% 85%, rgba(253, 213, 222, 0.55) 0%, transparent 50%),
+      #fff9f7;
+  }
+}
+
+.font-display {
+  font-family: var(--font-serif);
+}
+
+.font-handwriting {
+  font-family: var(--font-script);
+}
+
+/* Premium Glassmorphism Surfaces */
+.glass-card {
+  background: rgba(255, 255, 255, 0.72);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border: 1px solid rgba(255, 255, 255, 0.85);
+  box-shadow:
+    0 20px 50px -15px rgba(158, 95, 83, 0.16),
+    0 4px 20px -4px rgba(201, 24, 74, 0.06);
+}
+
+.glass-dark {
+  background: rgba(42, 16, 25, 0.68);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border: 1px solid rgba(255, 220, 225, 0.16);
+  box-shadow: 0 24px 60px -15px rgba(30, 6, 14, 0.45);
+}
+
+.rose-gold-text {
+  background: linear-gradient(135deg, #9e5f53 0%, #c9184a 45%, #d49689 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.rose-gold-gradient {
+  background: linear-gradient(135deg, #e11d48 0%, #c9184a 42%, #c98a7c 100%);
+}
+
+.shimmer-border {
+  position: relative;
+}
+
+.shimmer-border::before {
+  content: "";
+  position: absolute;
+  inset: -1px;
+  border-radius: inherit;
+  padding: 1px;
+  background: linear-gradient(125deg, rgba(225, 29, 72, 0.35), rgba(212, 163, 115, 0.55), rgba(255, 255, 255, 0.8), rgba(225, 29, 72, 0.3));
+  -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+  mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  pointer-events: none;
+}
+
+@keyframes floatSlow {
+  0%, 100% {
+    transform: translateY(0px) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-14px) rotate(3deg);
+  }
+}
+
+@keyframes heartbeatGlow {
+  0%, 100% {
+    transform: scale(1);
+    filter: drop-shadow(0 0 18px rgba(225, 29, 72, 0.42));
+  }
+  18% {
+    transform: scale(1.1);
+    filter: drop-shadow(0 0 28px rgba(225, 29, 72, 0.65));
+  }
+  32% {
+    transform: scale(1.02);
+  }
+  48% {
+    transform: scale(1.08);
+    filter: drop-shadow(0 0 24px rgba(201, 138, 124, 0.6));
+  }
+}
+
+.animate-float-slow {
+  animation: floatSlow 6s ease-in-out infinite;
+}
+
+.animate-heartbeat {
+  animation: heartbeatGlow 2.4s ease-in-out infinite;
+}
+
+/* Custom subtle scrollbars */
+::-webkit-scrollbar {
+  width: 9px;
+}
+::-webkit-scrollbar-track {
+  background: #fff5f3;
+}
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, #e5b8ad, #fb7185);
+  border-radius: 999px;
+}

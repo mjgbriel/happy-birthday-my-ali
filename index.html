@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy Birthday, My Ali ❤️ – A Journey of Us</title>
+  <meta name="description"
+    content="A romantic interactive birthday keepsake celebrating our love story, memories, photos, videos, and future together." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Dancing+Script:wght@500;600;700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet" />
+</head>
+
+<body class="bg-[#fff9f7] text-[#3a2027] antialiased selection:bg-rose-200 selection:text-rose-950">
+  <div id="root"></div>
+  <script type="module" src="/src/main.jsx"></script>
+  <script>
+    // Fallback for static servers like VS Code "Go Live" that do not run Vite's JSX transform
+    window.addEventListener('load', function () {
+      setTimeout(function () {
+        if (!window.__ROMANTIC_APP_MOUNTED__ && window.location.pathname.indexOf('/dist/') === -1) {
+          window.location.replace('./dist/index.html');
+        }
+      }, 350);
+    });
+  </script>
+</body>
+
+</html>
